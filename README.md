@@ -27,6 +27,7 @@
    ```powershell
    git clone https://github.com
    cd DeepCoolLhm-ASSASSIN-IV-VC-VISION
+
    ```
 
 2. Соберите готовый исполняемый файл в папку `C:\Tools\DeepCool` (выполните в **PowerShell от имени администратора**):
@@ -61,11 +62,11 @@
   ```
 * **Полное удаление с ПК:**
   ```powershell
-  schtasks /end /tn "DeepCoolDisplay" 2>\$null
+  schtasks /end /tn "DeepCoolDisplay" 2>$null
   schtasks /delete /tn "DeepCoolDisplay" /f
-  taskkill /F /IM DeepCoolLhm.exe 2>\$null
-  sc.exe stop LibreHardwareMonitorLib 2>\$null
-  sc.exe delete LibreHardwareMonitorLib 2>\$null
-  Remove-MpPreference -ExclusionPath "C:\Tools\DeepCool" 2>\$null
+  taskkill /F /IM DeepCoolLhm.exe 2>$null
+  sc.exe stop LibreHardwareMonitorLib 2>$null
+  sc.exe delete LibreHardwareMonitorLib 2>$null
+  Remove-MpPreference -ExclusionPath "C:\Tools\DeepCool" 2>$null
   Remove-Item -Path "C:\Tools\DeepCool" -Recurse -Force
   ```
