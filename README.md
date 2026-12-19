@@ -25,8 +25,8 @@
 
 1. Клонируйте репозиторий или скачайте исходники в любую папку (например, `C:\Tools\DeepCool\src`):
    ```powershell
-   git clone [https://github.com](https://github.com/sky-969/DeepCoolLhm-ASSASSIN-IV-VC-VISION?tab=readme-ov-file)
-   cd deepcool-assassin4-vision-windows
+   git clone https://github.com
+   cd DeepCoolLhm-ASSASSIN-IV-VC-VISION
    ```
 
 2. Соберите готовый исполняемый файл в папку `C:\Tools\DeepCool` (выполните в **PowerShell от имени администратора**):
